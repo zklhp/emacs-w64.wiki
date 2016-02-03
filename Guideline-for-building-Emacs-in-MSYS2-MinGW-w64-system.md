@@ -37,7 +37,6 @@ Since Emacs's development has finally migrated from Bazaar to Git, you can get E
 
 The first line installs Git and the second line get the code. For more information, read the [quick start guide](http://www.emacswiki.org/emacs/GitQuickStartForEmacsDevs) from EmacsWiki. Or you can download the release version from [gnu ftp](http://ftp.gnu.org/gnu/emacs/). It should be pointed that the the autocrlf feature of Git may mess up the configure file. Therefore it is better to disable this feature by running the command:
 
-    :::bash
     git config core.autocrlf false
 
 ## configure; make; make install ##
@@ -54,7 +53,6 @@ Note that I disable imagemagick because Emacs does not support it in Windows.
 
 If all of the above are successfully done, you should have an Emacs installed in `C:\emacs`. However, it may not work properly since it depends on DLLs in the MinGW-w64 environment. I use the following command to make sure the DLLs are placed with the execution file:
 
-    :::bash
     cp /mingw64/bin/{libwinpthread-*.dll,libXpm-noX*.dll,libdbus-*.dll} /c/emacs/bin
     cp /mingw64/bin/{libgomp-*.dll,libgcc_s_seh-*.dll,libglib-*.dll} /c/emacs/bin
     cp /mingw64/bin/{libintl-*.dll,libiconv-*.dll,libgobject-*.dll} /c/emacs/bin
@@ -69,8 +67,6 @@ If all of the above are successfully done, you should have an Emacs installed in
     cp /mingw64/bin/{libjpeg-*.dll,libgif-*.dll,libbz2-*.dll,libjbig-*.dll} /c/emacs/bin
     cp /mingw64/bin/{libgmp-*.dll,libhogweed-*.dll,libnettle-*.dll} /c/emacs/bin
     cp /mingw64/bin/{libp11-kit-*.dll,libtasn1-*.dll} /c/emacs/bin
-
-** I have to write this command in this stupid way because sourceforge does not show a long line in code block. Let me know if you have a solution. Thanks. **
 
 If you only run Emacs in your PC and your MinGW-w64 binary folder (e.g. `C:\msys64\mingw64\bin`) is in PATH the above copy step can be optional.
 
