@@ -4,7 +4,6 @@ The following guideline described how to compile GNU Emacs with MSYS2/MinGW-w64 
 
 Download the **x86_64 version of MSYS2** [here](http://repo.msys2.org/distrib/x86_64/) and install in your preferred directory, e.g. `C:\msys64`. Note that path containing **spaces** may causes problems. Run `msys2_shell.bat` in the `C:\msys64` and you will see a BASH window opened. In the BASH prompt, use the following commands to install the necessary packages:
 
-    :::bash
     pacman -S base-devel mingw-w64-x86_64-toolchain \
     mingw-w64-x86_64-xpm-nox mingw-w64-x86_64-libtiff \
     mingw-w64-x86_64-giflib mingw-w64-x86_64-jbigkit \
@@ -33,7 +32,6 @@ Build required package
 
 Since Emacs's development has finally migrated from Bazaar to Git, you can get Emacs's source code with the following two lines.
 
-    :::bash
     pacman -S git
     git clone git://git.savannah.gnu.org/emacs.git
 
@@ -48,11 +46,7 @@ Run **mingw64_shell.bat** in `C:\msys64`. This will open a BASH window for **Min
 
     :::bash
     ./autogen
-    PKG_CONFIG_PATH=/mingw64/lib/pkgconfig ./configure \
-    --host=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 \
-    --build=x86_64-w64-mingw32 --with-wide-int --with-jpeg --with-xpm \
-    --with-png --with-tiff --with-rsvg --with-xml2 --with-gnutls \
-    --with-xft --without-imagemagick
+    PKG_CONFIG_PATH=/mingw64/lib/pkgconfig ./configure --without-imagemagick
     make
     make install prefix=/c/emacs
 
