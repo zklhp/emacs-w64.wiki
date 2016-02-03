@@ -1,6 +1,4 @@
-Licensed under CC BY-SA 3.0.
-
-The following guideline described how to compile GNU Emacs with MSYS2/MinGW-w64 combination. The offical repository now has an [INSTALL.W64](http://git.savannah.gnu.org/cgit/emacs.git/tree/nt/INSTALL.W64) document based on this guideline.
+The following guideline described how to compile GNU Emacs with MSYS2/MinGW-w64 combination. The official repository now has an [INSTALL.W64](http://git.savannah.gnu.org/cgit/emacs.git/tree/nt/INSTALL.W64) document based on this guideline.
 
 ## Set up the MSYS2/MinGW-w64 build environment ##
 
