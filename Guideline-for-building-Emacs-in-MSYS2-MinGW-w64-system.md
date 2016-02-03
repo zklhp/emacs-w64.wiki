@@ -72,4 +72,4 @@ If you only run Emacs in your PC and your MinGW-w64 binary folder (e.g. `C:\msys
 
 ## Run ##
 
-Double click the runemacs.exe in `C:\emacs\bin`. If no errors occur, you have successfully builded the 64-Bit version of GNU Emacs.
+Double click the runemacs.exe in `C:\emacs\bin`. If no errors occur, you have successfully built the 64-Bit version of GNU Emacs.
